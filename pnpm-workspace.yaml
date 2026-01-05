@@ -1,5 +1,3 @@
-cat > pnpm-workspace.yaml << 'EOF'
 packages:
-  - "apps/*"
-  - "packages/*"
-EOF
+  - 'apps/*'
+  - 'packages/*'

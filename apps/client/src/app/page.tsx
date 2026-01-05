@@ -1,0 +1,9 @@
+import { Test } from '@repo/shared';
+
+export default function Home() {
+  return (
+    <main>
+      <Test />
+    </main>
+  );
+}
